@@ -17,5 +17,9 @@
   ],
   "privacyPolicyUrl": "https://www.waynesi.com/privacy",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/wayne-si/wayne-plugin",
+  "documentationUrl": "https://www.waynesi.com/connect",
+  "supportUrl": "mailto:hey@waynesi.com",
+  "termsOfServiceUrl": "https://www.waynesi.com/terms"
 }
