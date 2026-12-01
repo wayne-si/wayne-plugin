@@ -15,5 +15,7 @@
     "crm",
     "sequences"
   ],
-  "privacyPolicyUrl": "https://www.waynesi.com/privacy"
+  "privacyPolicyUrl": "https://www.waynesi.com/privacy",
+  "license": "MIT",
+  "icon": "icon.png"
 }
