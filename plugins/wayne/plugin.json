@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wayne",
+  "version": "1.0.0",
+  "description": "Find customers and run outreach in your Wayne workspace from your own agent.",
+  "author": { "name": "Wayne", "url": "https://www.waynesi.com" },
+  "homepage": "https://www.waynesi.com/connect",
+  "privacyPolicyURL": "https://www.waynesi.com/privacy",
+  "supportURL": "mailto:hey@waynesi.com"
+}

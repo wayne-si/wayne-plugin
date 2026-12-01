@@ -1,0 +1,19 @@
+{
+  "name": "wayne",
+  "version": "1.0.0",
+  "description": "Find customers and run outreach in your Wayne workspace from your own agent.",
+  "author": {
+    "name": "Wayne",
+    "email": "hey@waynesi.com",
+    "url": "https://www.waynesi.com"
+  },
+  "homepage": "https://www.waynesi.com/connect",
+  "keywords": [
+    "sales",
+    "outreach",
+    "leads",
+    "crm",
+    "sequences"
+  ],
+  "privacyPolicyUrl": "https://www.waynesi.com/privacy"
+}
