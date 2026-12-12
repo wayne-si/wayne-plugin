@@ -1,75 +1,47 @@
-# Wayne for your own agent
+# Wayne for agents
 
-Use your Wayne workspace from Claude, ChatGPT, Claude Code, Codex, Cursor or any agent that speaks the Model Context Protocol. Your agent reads your lists, leads, sequences and results, builds campaigns, and hands the searching and qualifying to Wayne's own agent. Connect once and it works across your whole workspace.
+Find buyers, build a list, check replies and track deals in a Wayne workspace. Start by asking “Which replies need my attention today?” This reads the inbox summary without contacting anyone.
 
-The connector's address is `https://mcp.waynesi.com/mcp`.
+## Connect
 
-## Claude
+Use the remote MCP server at `https://www.waynesi.com/primitives/v2/mcp`. An existing connection to an older address must be replaced. The workspace owner signs in to Wayne using OAuth. Select only Read for a first test. Never paste passwords or keys into chat.
 
-Open Plugins, select Add, then Add custom connector. Name it Wayne, paste the address and sign in to Wayne. You choose the workspace and whether Claude may change things. This works on every Claude plan; the free plan allows one custom connector.
+- In Claude, add a custom connector with this URL and automatic OAuth registration.
+- In ChatGPT, open Plugins, select Add, then Add custom MCP server and choose OAuth.
+- In Grok, open Connect Apps and add a custom connector.
+- For Claude Code, install the plugin and its two skills with the commands below. Open `/mcp` to authenticate.
 
-## ChatGPT
-
-On Business and Enterprise, an admin opens Plugins, selects the plus button, then Add custom MCP server, and pastes the address. ChatGPT Pro can add it for reading only. Other plans connect apps from ChatGPT's plugin directory, where Wayne is not listed yet.
-
-## Every coding agent at once
-
-```bash
-npx add-mcp https://mcp.waynesi.com/mcp
-```
-
-It finds the coding agents installed on your machine (Claude Code, Codex, Cursor, VS Code and others) and adds Wayne to each. Sign in when your agent asks.
-
-## Claude Code
-
-As a plugin, which also installs the two skills:
-
-```bash
+```sh
 claude plugin marketplace add wayne-si/wayne-plugin
 claude plugin install wayne@wayne
 ```
 
-Then run `/mcp` in Claude Code and sign in to Wayne.
+To connect the server alone, choose your client and run its command.
 
-Or the connector alone, with a key from Wayne (AI connections, Connect an AI):
+```sh
+# Claude Code
+claude mcp add --transport http wayne https://www.waynesi.com/primitives/v2/mcp
 
-```bash
-claude mcp add --transport http wayne https://mcp.waynesi.com/mcp --header "Authorization: Bearer $WAYNE_API_KEY"
-```
-
-## Codex
-
-```bash
-codex mcp add wayne --url https://mcp.waynesi.com/mcp
+# Codex
+codex mcp add wayne --url https://www.waynesi.com/primitives/v2/mcp
 codex mcp login wayne
 ```
 
-Or with a key, in `~/.codex/config.toml`:
+## What the skills do
 
-```toml
-[mcp_servers.wayne]
-url = "https://mcp.waynesi.com/mcp"
-bearer_token_env_var = "WAYNE_API_KEY"
-```
+- **Run a campaign** helps you find sources, check prices, build and enrich a list, qualify leads and review a draft before sending.
+- **Work the pipeline** helps you review incoming replies, follow up, check account health and compare outcomes.
 
-## Cursor and other agents
+## Contact sources, authority and opt-outs
 
-Add a remote server with the address above. Sign in when asked, or send a key as the header `Authorization: Bearer <key>`.
+Wayne processes business contact details on the workspace customer's instructions under the [Wayne Terms](https://www.waynesi.com/terms). Sources include customer imports, authorized Gmail and Outlook connections, public business websites and data providers such as Apollo. Check each record's source before use. A connected account authorizes access to its data. It does not establish that a prospect consented to outreach.
 
-```json
-{
-  "mcpServers": {
-    "wayne": {
-      "url": "https://mcp.waynesi.com/mcp",
-      "headers": { "Authorization": "Bearer ${WAYNE_API_KEY}" }
-    }
-  }
-}
-```
+Use only contacts you have a lawful basis to process and permission to contact where required. The customer must establish the basis for each use. Wayne prohibits spam and unsolicited bulk messaging. Do not start outreach when authorization is unclear. Identify the sender, provide a working opt-out and honor requests to stop. In Wayne, use `people_block` to suppress an address or domain and stop matching active and pending enrollments. Suppression preserves history.
 
-## What is in this folder
+If your details appear in Wayne, email [hey@waynesi.com](mailto:hey@waynesi.com) to object, opt out, request removal or correct your information. Include the affected address and, if known, the sender. See [Privacy](https://www.waynesi.com/privacy).
 
-- `plugins/wayne/.claude-plugin/plugin.json` and `.mcp.json`: the plugin as Claude Code reads it.
-- `plugins/wayne/plugin.json` and `mcp.json`: the same plugin in the Agent Plugins format, for the directory ChatGPT and Codex share.
-- `plugins/wayne/skills/`: two skills in the open Agent Skills format, "run-a-campaign" and "work-the-pipeline".
-- `.claude-plugin/marketplace.json`: lets Claude Code install the plugin from this repository.
+## Permissions and costs
+
+Read access can expose records, messages and calendars. Write access can change records and spend workspace credits. Sending can contact people or change meetings. Confirm the cost before any paid operation and show the exact audience and messages before sending. Revoke access in [Keys](https://www.waynesi.com/keys).
+
+[Setup and support](https://www.waynesi.com/agents) · [Action catalog](https://www.waynesi.com/primitives/v2/catalog)

@@ -1,13 +1,13 @@
 {
   "name": "wayne",
-  "version": "1.0.0",
-  "description": "Find customers and run outreach in your Wayne workspace from your own agent.",
+  "version": "2.0.0",
+  "description": "Find buyers, enrich lists, check account health, review replies and track sales in Wayne. Connect with OAuth and choose permissions. Honor opt-outs and confirm costs and recipients before outreach.",
   "author": {
     "name": "Wayne",
     "email": "hey@waynesi.com",
     "url": "https://www.waynesi.com"
   },
-  "homepage": "https://www.waynesi.com/connect",
+  "homepage": "https://www.waynesi.com/agents",
   "keywords": [
     "sales",
     "outreach",
@@ -15,11 +15,7 @@
     "crm",
     "sequences"
   ],
-  "privacyPolicyUrl": "https://www.waynesi.com/privacy",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/wayne-si/wayne-plugin",
-  "documentationUrl": "https://www.waynesi.com/connect",
-  "supportUrl": "mailto:hey@waynesi.com",
-  "termsOfServiceUrl": "https://www.waynesi.com/terms"
+  "privacyPolicyUrl": "https://www.waynesi.com/privacy"
 }

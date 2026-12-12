@@ -1,14 +1,47 @@
-# Wayne
+# Wayne for agents
 
-Find customers and run outreach in your Wayne workspace from your own agent.
+Find buyers, build a list, check replies and track deals in a Wayne workspace. Start by asking “Which replies need my attention today?” This reads the inbox summary without contacting anyone.
 
-This plugin connects your agent to Wayne (`https://mcp.waynesi.com/mcp`) and adds two skills:
+## Connect
 
-- **run-a-campaign**: build a list, have Wayne's agent find and qualify leads, write a sequence, and ask to start it.
-- **work-the-pipeline**: review how outreach is going and act on it.
+Use the remote MCP server at `https://www.waynesi.com/primitives/v2/mcp`. An existing connection to an older address must be replaced. The workspace owner signs in to Wayne using OAuth. Select only Read for a first test. Never paste passwords or keys into chat.
 
-Sign in to Wayne when your agent asks. Your agent asks you before anything that sends a message.
+- In Claude, add a custom connector with this URL and automatic OAuth registration.
+- In ChatGPT, open Plugins, select Add, then Add custom MCP server and choose OAuth.
+- In Grok, open Connect Apps and add a custom connector.
+- For Claude Code, install the plugin and its two skills with the commands below. Open `/mcp` to authenticate.
 
-How to connect each tool: https://www.waynesi.com/connect
+```sh
+claude plugin marketplace add wayne-si/wayne-plugin
+claude plugin install wayne@wayne
+```
 
-Privacy: https://www.waynesi.com/privacy
+To connect the server alone, choose your client and run its command.
+
+```sh
+# Claude Code
+claude mcp add --transport http wayne https://www.waynesi.com/primitives/v2/mcp
+
+# Codex
+codex mcp add wayne --url https://www.waynesi.com/primitives/v2/mcp
+codex mcp login wayne
+```
+
+## What the skills do
+
+- **Run a campaign** helps you find sources, check prices, build and enrich a list, qualify leads and review a draft before sending.
+- **Work the pipeline** helps you review incoming replies, follow up, check account health and compare outcomes.
+
+## Contact sources, authority and opt-outs
+
+Wayne processes business contact details on the workspace customer's instructions under the [Wayne Terms](https://www.waynesi.com/terms). Sources include customer imports, authorized Gmail and Outlook connections, public business websites and data providers such as Apollo. Check each record's source before use. A connected account authorizes access to its data. It does not establish that a prospect consented to outreach.
+
+Use only contacts you have a lawful basis to process and permission to contact where required. The customer must establish the basis for each use. Wayne prohibits spam and unsolicited bulk messaging. Do not start outreach when authorization is unclear. Identify the sender, provide a working opt-out and honor requests to stop. In Wayne, use `people_block` to suppress an address or domain and stop matching active and pending enrollments. Suppression preserves history.
+
+If your details appear in Wayne, email [hey@waynesi.com](mailto:hey@waynesi.com) to object, opt out, request removal or correct your information. Include the affected address and, if known, the sender. See [Privacy](https://www.waynesi.com/privacy).
+
+## Permissions and costs
+
+Read access can expose records, messages and calendars. Write access can change records and spend workspace credits. Sending can contact people or change meetings. Confirm the cost before any paid operation and show the exact audience and messages before sending. Revoke access in [Keys](https://www.waynesi.com/keys).
+
+[Setup and support](https://www.waynesi.com/agents) · [Action catalog](https://www.waynesi.com/primitives/v2/catalog)

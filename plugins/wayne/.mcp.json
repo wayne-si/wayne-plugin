@@ -2,7 +2,7 @@
   "mcpServers": {
     "wayne": {
       "type": "http",
-      "url": "https://mcp.waynesi.com/mcp"
+      "url": "https://www.waynesi.com/primitives/v2/mcp"
     }
   }
 }
