@@ -27,6 +27,10 @@ codex mcp add wayne --url https://www.waynesi.com/primitives/v2/mcp
 codex mcp login wayne
 ```
 
+## Plugin packages
+
+Claude Code uses the marketplace entry in this repository. For clients that support Agent Plugins, use the portable directory as the package root. Both include the same two skills. Update and compare both skill copies before releasing.
+
 ## What the skills do
 
 - **Run a campaign** helps you find sources, check prices, build and enrich a list, qualify leads and review a draft before sending.

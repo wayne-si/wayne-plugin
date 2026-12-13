@@ -2,30 +2,7 @@
 
 Find buyers, build a list, check replies and track deals in a Wayne workspace. Start by asking “Which replies need my attention today?” This reads the inbox summary without contacting anyone.
 
-## Connect
-
-Use the remote MCP server at `https://www.waynesi.com/primitives/v2/mcp`. An existing connection to an older address must be replaced. The workspace owner signs in to Wayne using OAuth. Select only Read for a first test. Never paste passwords or keys into chat.
-
-- In Claude, add a custom connector with this URL and automatic OAuth registration.
-- In ChatGPT, open Plugins, select Add, then Add custom MCP server and choose OAuth.
-- In Grok, open Connect Apps and add a custom connector.
-- For Claude Code, install the plugin and its two skills with the commands below. Open `/mcp` to authenticate.
-
-```sh
-claude plugin marketplace add wayne-si/wayne-plugin
-claude plugin install wayne@wayne
-```
-
-To connect the server alone, choose your client and run its command.
-
-```sh
-# Claude Code
-claude mcp add --transport http wayne https://www.waynesi.com/primitives/v2/mcp
-
-# Codex
-codex mcp add wayne --url https://www.waynesi.com/primitives/v2/mcp
-codex mcp login wayne
-```
+The workspace owner connects Wayne and selects permissions. Start with Read access. The setup guide and privacy policy are linked in the plugin listing.
 
 ## What the skills do
 
@@ -43,5 +20,3 @@ If your details appear in Wayne, email [hey@waynesi.com](mailto:hey@waynesi.com)
 ## Permissions and costs
 
 Read access can expose records, messages and calendars. Write access can change records and spend workspace credits. Sending can contact people or change meetings. Confirm the cost before any paid operation and show the exact audience and messages before sending. Revoke access in [Keys](https://www.waynesi.com/keys).
-
-[Setup and support](https://www.waynesi.com/agents) · [Action catalog](https://www.waynesi.com/primitives/v2/catalog)
