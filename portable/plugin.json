@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wayne",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Find buyers, enrich lists, check account health, review replies and track sales in Wayne. Connect with OAuth and choose permissions. Honor opt-outs and confirm costs and recipients before outreach.",
   "author": {
     "name": "Wayne",
@@ -15,7 +15,7 @@
         "shortDescription": "Sales data and outreach",
         "longDescription": "Find buyers, enrich lists, check account health, review replies and track sales in Wayne. Connect with OAuth and choose permissions. Honor opt-outs and confirm costs and recipients before outreach.",
         "websiteURL": "https://www.waynesi.com/agents",
-        "supportURL": "https://www.waynesi.com/agents#support",
+        "supportURL": "https://github.com/wayne-si/wayne-plugin#support",
         "privacyPolicyURL": "https://www.waynesi.com/privacy",
         "termsOfServiceURL": "https://www.waynesi.com/terms"
       }
